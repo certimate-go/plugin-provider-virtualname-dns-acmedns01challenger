@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "virtualname-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "token",
+        "valueType": "secret",
+        "labelKey": "plugin.virtualname-dns.access.token",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}

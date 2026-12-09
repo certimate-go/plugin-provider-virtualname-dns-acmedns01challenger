@@ -1,0 +1,6 @@
+{
+  "plugin.virtualname-dns.name": "Virtualname",
+  "plugin.virtualname-dns.description": "ACME DNS-01 via Virtualname.",
+  "plugin.virtualname-dns.access.token": "API token",
+  "plugin.virtualname-dns.config.httpTimeout": "API request timeout in seconds"
+}
